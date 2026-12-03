@@ -1,0 +1,39 @@
+# ---- Keil MDK 构建产物 ----
+Objects/
+Listings/
+DebugConfig/
+RTE/
+*.uvguix.*
+*.uvoptx
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.sct
+*.iex
+*.build_log.htm
+
+# ---- STM32CubeMX ----
+*.mxproject
+
+# ---- 立创EDA / Altium 自动备份 ----
+*_autosave*
+*.bak
+
+# ---- Office 临时文件 ----
+~$*
+*.tmp
+
+# ---- 系统 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- 本地临时 ----
+_tmp_*
